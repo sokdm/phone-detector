@@ -92,7 +92,7 @@ h1 {
     }
 }
 
-@media screen and (min-width: 407px) and (max-width: 408px) and (min-height: 906px) and (max-height: 907px) {
+@media screen and (min-width: 410px) and (max-width: 412px) and (min-height: 800px) and (max-height: 802px) {
     .phone4 {
         display: block;
     }
