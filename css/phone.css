@@ -62,7 +62,7 @@ h1 {
     font-size: 14px;
 }
 
-@media screen and (min-width: 429px) and (max-width: 430px) and (min-height: 931px) and (max-height: 932px) {
+@media screen and (min-width: 429px) and (max-width: 430px) and (max-height: 932px) {
     .phone1 {
         display: block;
     }
@@ -92,7 +92,7 @@ h1 {
     }
 }
 
-@media screen and (min-width: 410px) and (max-width: 412px) and (min-height: 800px) and (max-height: 802px) {
+@media screen and (min-width: 407px) and (max-width: 408px) and (min-height: 906px) and (max-height: 907px) {
     .phone4 {
         display: block;
     }
@@ -112,7 +112,7 @@ h1 {
     }
 }
 
-@media screen and (min-width: 427px) and (max-width: 429px) and (min-height: 743px) and (max-height: 743px) {
+@media screen and (min-width: 427px) and (max-width: 428px) and (min-height: 925px) and (max-height: 926px) {
     .phone6 {
         display: block;
     }
